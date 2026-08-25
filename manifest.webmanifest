@@ -1,0 +1,17 @@
+{
+  "name": "ML Drill",
+  "short_name": "ML Drill",
+  "description": "Bilingual ML practice: multiple-choice and written questions across 14 domains and 4 difficulty levels.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D1017",
+  "theme_color": "#0D1017",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
