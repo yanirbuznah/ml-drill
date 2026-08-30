@@ -1,5 +1,5 @@
 /* ML Drill service worker — app shell is cache-first, fonts are cached on first use. */
-const VERSION = "mldrill-v1";
+const VERSION = "mldrill-v2";
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",
